@@ -1,0 +1,183 @@
+/* GlückskeksNinja – Corporate Design */
+/* Warm, einladend, ruhig – Cremetöne, sanftes Orange, Beige */
+
+:root {
+  /* Farbpalette */
+  --color-cream: #faf6f0;
+  --color-cream-dark: #f0e9df;
+  --color-warm-white: #fffdf9;
+  --color-beige: #e8dcc8;
+  --color-orange-soft: #d4a574;
+  --color-orange: #c4956a;
+  --color-orange-dark: #a67c52;
+  --color-brown: #5c4a3a;
+  --color-brown-dark: #3d3228;
+  --color-green-soft: #8fa68a;
+  --color-gold: #b8860b;
+  
+  /* Typografie */
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-brown);
+  background-color: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-orange-dark);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-orange);
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-brown-dark);
+}
+
+h1 { font-size: 2rem; margin: 0 0 var(--space-lg); }
+h2 { font-size: 1.5rem; margin: var(--space-xl) 0 var(--space-md); }
+h3 { font-size: 1.25rem; margin: var(--space-lg) 0 var(--space-sm); }
+h4 { font-size: 1.125rem; margin: var(--space-md) 0 var(--space-sm); }
+
+p {
+  margin: 0 0 var(--space-md);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Layout */
+.site-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: var(--space-xl) var(--space-md);
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-warm-white);
+  background-color: var(--color-orange);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--transition-normal);
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--color-orange-dark);
+  text-decoration: none;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-orange-dark);
+  outline-offset: 2px;
+}
+
+/* Quote / Spruch Cards */
+.quote-card {
+  background: var(--color-warm-white);
+  border-left: 4px solid var(--color-orange-soft);
+  padding: var(--space-lg);
+  margin: var(--space-lg) 0;
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 8px rgba(92, 74, 58, 0.06);
+}
+
+.quote-card p {
+  margin: 0;
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+/* Social links */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  list-style: none;
+  padding: 0;
+  margin: var(--space-lg) 0;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+@media (min-width: 768px) {
+  h1 { font-size: 2.5rem; }
+  .main-content {
+    padding: var(--space-2xl) var(--space-xl);
+  }
+}

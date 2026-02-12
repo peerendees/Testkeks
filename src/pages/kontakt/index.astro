@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const contactSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  name: 'Kontakt GlückskeksNinja',
+  url: 'https://glueckskeksninja.de/kontakt/',
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'GlückskeksNinja',
+    url: 'https://glueckskeksninja.de',
+  },
+};
+---
+
+<BaseLayout
+  title="Kontakt"
+  description="Kontakt zu GlückskeksNinja – Teile deine Themen, Ideen für Micro-Coaching oder Feedback mit uns."
+  canonical="/kontakt/"
+  schema={contactSchema}
+>
+  <article>
+    <h1>Kontakt</h1>
+
+    <p>
+      Diese Seite ist deine Einladung, aktiv mitzumachen. Welche Sprüche helfen dir? Welche Zitate geben dir Kraft, wenn du mal nicht weiter weißt? Teile sie mit uns und anderen.
+    </p>
+
+    <p>
+      Du kannst hier deine Ideen für Micro-Coaching zeigen und uns verraten, welche Themen dich beschäftigen und wo du Unterstützung suchst.
+    </p>
+
+    <h2>Was sind deine Themen?</h2>
+    <p>
+      Folge dem GlückskeksNinja auch auf:
+    </p>
+    <ul class="social-links">
+      <li><a href="https://facebook.com/glueckskeksninja" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+      <li><a href="https://instagram.com/glueckskeksninja" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      <li><a href="https://linkedin.com/company/glueckskeksninja" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://chat.whatsapp.com/DRUeIpYAlC79NvdY2t2XV7" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+    </ul>
+  </article>
+</BaseLayout>

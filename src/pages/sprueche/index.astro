@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://glueckskeksninja.de/' },
+    { '@type': 'ListItem', position: 2, name: 'Sprüche', item: 'https://glueckskeksninja.de/sprueche/' },
+  ],
+};
+---
+
+<BaseLayout
+  title="Alle Sprüche"
+  description="Entdecke alle Sprüche des GlückskeksNinja – Zitate, Affirmationen und Sinnsprüche für Inspiration und Selbsthilfe."
+  canonical="/sprueche/"
+  schema={breadcrumbSchema}
+>
+  <article>
+    <h1>Alle Sprüche des GlückskeksNinja</h1>
+
+    <p>
+      Hier findest du viele weitere Sprüche, die dich begleiten können. Ein Klick auf einen Spruch öffnet mehr Inspiration und Tiefe zu dem jeweiligen Thema.
+    </p>
+
+    <nav aria-label="Spruch-Kategorien">
+      <h2>Nach Kategorie entdecken</h2>
+      <ul>
+        <li><a href="/zitate/">Zitate</a> – Weisheiten von bekannten Denkern und Persönlichkeiten</li>
+        <li><a href="/affirmationen/">Affirmationen</a> – Über 900 Affirmationen für deinen Alltag</li>
+        <li><a href="/lebenshilfe/">Lebenshilfe</a> – Anleitungen und Inspirationen zum Selbstcoaching</li>
+      </ul>
+    </nav>
+
+    <p>
+      Jeder Tag bietet eine neue Chance. Welche Sprüche helfen dir? Teile sie mit uns und anderen – <a href="/kontakt/">deine Themen</a> sind willkommen.
+    </p>
+  </article>
+</BaseLayout>

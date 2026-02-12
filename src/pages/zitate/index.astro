@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://glueckskeksninja.de/' },
+    { '@type': 'ListItem', position: 2, name: 'Zitate', item: 'https://glueckskeksninja.de/zitate/' },
+  ],
+};
+---
+
+<BaseLayout
+  title="Zitate"
+  description="Zitate und Weisheiten für Inspiration – Sinnsprüche, die dein Leben verändern können."
+  canonical="/zitate/"
+  schema={breadcrumbSchema}
+>
+  <article>
+    <h1>Zitate</h1>
+
+    <p>
+      Weisheiten von bekannten Denkern und Persönlichkeiten. Manchmal reicht ein Satz, um dir eine völlig neue Perspektive zu schenken und dich mit deiner inneren Kraft zu verbinden.
+    </p>
+
+    <p>
+      <a href="/sprueche/">Zurück zu allen Sprüchen</a>
+    </p>
+  </article>
+</BaseLayout>

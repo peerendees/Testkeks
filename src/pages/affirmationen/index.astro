@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://glueckskeksninja.de/' },
+    { '@type': 'ListItem', position: 2, name: 'Affirmationen', item: 'https://glueckskeksninja.de/affirmationen/' },
+  ],
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Was sind Affirmationen?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Affirmationen sind positive, bestärkende Aussagen, die dich daran erinnern, wie stark du bist. Sie helfen dir, jeden Tag mit Mut und Zuversicht zu starten und deinen Werkzeugkasten für Selbsthilfe zu füllen.',
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Affirmationen"
+  description="Über 900 Affirmationen für deinen Alltag – Worte, die dich daran erinnern, wie stark du bist."
+  canonical="/affirmationen/"
+  schema={[breadcrumbSchema, faqSchema]}
+>
+  <article>
+    <h1>Affirmation für deinen Tag</h1>
+
+    <p>
+      Jeder Tag bringt seine eigenen Herausforderungen – aber er hält auch Geschenke für dich bereit. Manchmal ist es beides zugleich. Damit du deine Kraft nicht verlierst, sondern jeden Tag mit Mut und Zuversicht startest, findest du hier Affirmationen, die dich wirklich weiterbringen.
+    </p>
+
+    <p>
+      Wenn du eine Affirmation gefunden hast, die dich anspricht, klicke einfach darauf und erfahre mehr darüber. Entdecke hier über 900 Affirmationen, die deinen Alltag bereichern können und deinen Werkzeugkasten für Selbsthilfe füllen.
+    </p>
+
+    <p>
+      <a href="/sprueche/">Zurück zu allen Sprüchen</a>
+    </p>
+  </article>
+</BaseLayout>

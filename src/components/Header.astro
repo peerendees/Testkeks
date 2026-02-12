@@ -1,0 +1,87 @@
+---
+const currentPath = Astro.url.pathname;
+const navItems = [
+  { href: '/', label: 'Startseite' },
+  { href: '/sprueche/', label: 'Sprüche' },
+  { href: '/zitate/', label: 'Zitate' },
+  { href: '/affirmationen/', label: 'Affirmationen' },
+  { href: '/lebenshilfe/', label: 'Lebenshilfe' },
+  { href: '/ueber-mich/', label: 'Über mich' },
+  { href: '/kontakt/', label: 'Kontakt' },
+];
+---
+
+<header role="banner" class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="GlückskeksNinja – Startseite">
+      GlückskeksNinja
+    </a>
+    <nav aria-label="Hauptmenü" class="main-nav">
+      <ul class="nav-list">
+        {navItems.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class:list={['nav-link', { active: currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href)) }]}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background: var(--color-warm-white);
+    border-bottom: 1px solid var(--color-beige);
+    padding: var(--space-md) var(--space-lg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-brown-dark);
+    text-decoration: none;
+  }
+
+  .logo:hover {
+    text-decoration: none;
+    color: var(--color-orange-dark);
+  }
+
+  .nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm) var(--space-lg);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    color: var(--color-brown);
+  }
+
+  .nav-link.active {
+    color: var(--color-orange-dark);
+    font-weight: 600;
+  }
+</style>

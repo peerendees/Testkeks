@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const courseSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Course',
+  name: '30 Tage für mehr Selbstliebe',
+  description: '30 Tage lang eine Email mit einer kleinen Aufgabe – kostenlos und unverbindlich. Für echte Selbstliebe.',
+  provider: {
+    '@type': 'Organization',
+    name: 'GlückskeksNinja',
+  },
+};
+---
+
+<BaseLayout
+  title="30 Tage für mehr Selbstliebe"
+  description="Kostenloser Emailkurs: 30 Tage für mehr Selbstliebe. Jeden Tag eine kleine Aufgabe – unverbindlich."
+  canonical="/selbstliebe-kurs/"
+  schema={courseSchema}
+>
+  <article>
+    <h1>GlückskeksNinja Spezial – 30 Tage für mehr Selbstliebe</h1>
+
+    <p>
+      Wir haben einen ersten Emailkurs für dich zusammengestellt, der dir dabei helfen kann dich selbst (wieder) richtig lieben zu können. Du bekommst 30 Tage lang eine Email mit einer kleinen Aufgabe für dich und alles ist kostenlos und unverbindlich.
+    </p>
+
+    <p>
+      Wenn du alle Aufgaben wirklich für dich bearbeitest, ist das Level an echter Selbstliebe nach den 30 Tagen sicher auf einem ganz anderen Level. Einfach ausprobieren.
+    </p>
+
+    <p>
+      <em>Anmeldung – hier würde das Anmeldeformular eingebunden.</em>
+    </p>
+
+    <p>
+      <a href="/">Zurück zur Startseite</a>
+    </p>
+  </article>
+</BaseLayout>

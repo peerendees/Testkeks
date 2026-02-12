@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'GlückskeksNinja',
+  url: 'https://glueckskeksninja.de',
+  description: 'Hilfe zur Selbsthilfe. Inspiration für jeden Tag durch Zitate, Affirmationen und Sinnsprüche.',
+  slogan: 'Inspiration für jeden Tag.',
+  sameAs: [
+    'https://facebook.com/glueckskeksninja',
+    'https://instagram.com/glueckskeksninja',
+    'https://linkedin.com/company/glueckskeksninja',
+    'https://www.amazon.de/stores/author/B0DMXDFNMM',
+  ],
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'GlückskeksNinja',
+  url: 'https://glueckskeksninja.de',
+  description: 'Zitate, Affirmationen und Sinnsprüche für Inspiration und Selbsthilfe.',
+  publisher: { '@id': 'https://glueckskeksninja.de/#organization' },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Was ist GlückskeksNinja?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'GlückskeksNinja ist eine Website für Inspiration und Hilfe zur Selbsthilfe. Die kleinste Coaching-Einheit der Welt: Ein einziger Satz kann die Kraft haben, alles zu verändern. Hier findest du Zitate, Affirmationen und Sinnsprüche.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Warum Glückskeks-Ninja?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ein Glückskeks steht für kleine Weisheiten mit großer Wirkung. Der Ninja steht für Stärke und Geschick. GlückskeksNinja reicht dir die Weisheiten verpackt in kleine Häppchen – für Inspiration und Selbstcoaching.',
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="GlückskeksNinja"
+  description="Inspiration für jeden Tag. Zitate, Affirmationen und Sinnsprüche zur richtigen Zeit – Mini-Coaching für mehr Selbstliebe und innere Kraft. Hilfe zur Selbsthilfe."
+  canonical="/"
+  schema={[organizationSchema, websiteSchema, faqSchema]}
+>
+  <article>
+    <h1>Inspiration für jeden Tag.</h1>
+
+    <p>
+      Manchmal braucht es nur ein Zitat, eine Affirmation oder einen Sinnspruch zur richtigen Zeit, um dein ganzes Leben zu verändern. Diese kleinen Impulse sind wie Mini-Coaching-Sitzungen – direkt, auf den Punkt und voller Weisheit. Es gibt Menschen, die sie vielleicht als „Glückskeks-Weisheiten" abtun. Doch wer sich die Zeit nimmt, wirklich in diese Worte einzutauchen, der kann eine echte Veränderung spüren. Vielleicht reicht schon ein Satz, um dir eine völlig neue Perspektive zu schenken und dich mit deiner inneren Kraft zu verbinden.
+    </p>
+    <p>
+      Wenn dir ein Spruch ins Auge fällt, klicke einfach drauf und lass dich inspirieren. Möchtest du mehr entdecken? <a href="/sprueche/">Hier findest du noch viele weitere Sprüche, die dich begleiten können.</a>
+    </p>
+
+    <section aria-labelledby="selbstliebe-kurs">
+      <h2 id="selbstliebe-kurs">GlückskeksNinja Spezial – 30 Tage für mehr Selbstliebe</h2>
+      <p>
+        Wir haben einen ersten Emailkurs für dich zusammengestellt, der dir dabei helfen kann dich selbst (wieder) richtig lieben zu können. Du bekommst 30 Tage lang eine Email mit einer kleinen Aufgabe für dich und alles ist kostenlos und unverbindlich. Wenn du alle Aufgaben wirklich für dich bearbeitest, ist das Level an echter Selbstliebe nach den 30 Tagen sicher auf einem ganz anderen Level. Einfach ausprobieren.
+      </p>
+      <a href="/selbstliebe-kurs/" class="btn">Zum Selbstliebe Kurs</a>
+    </section>
+
+    <section aria-labelledby="affirmationen">
+      <h2 id="affirmationen">Affirmation für deinen Tag.</h2>
+      <p>
+        Jeder Tag bringt seine eigenen Herausforderungen – aber er hält auch Geschenke für dich bereit. Manchmal ist es beides zugleich. Damit du deine Kraft nicht verlierst, sondern jeden Tag mit Mut und Zuversicht startest, findest du hier Affirmationen, die dich wirklich weiterbringen. Worte, die dich daran erinnern, wie stark du bist und was du alles schaffen kannst.
+      </p>
+      <p>
+        Wenn du eine Affirmation gefunden hast, die dich anspricht, klicke einfach darauf und erfahre mehr darüber. Du möchtest noch mehr? <a href="/affirmationen/">Die 20 wirksamsten Affirmationen findest du hier.</a> Entdecke hier über 900 Affirmationen, die deinen Alltag bereichern können und deinen Werkzeugkasten für Selbsthilfe füllen.
+      </p>
+      <p>
+        <a href="https://www.amazon.de/dp/B0DMWG9HF1?tag=gkn09-21" target="_blank" rel="noopener noreferrer">Unser Buch bei Amazon</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="warum-glueckskeks">
+      <h2 id="warum-glueckskeks">Warum Glückskeks-Ninja?</h2>
+      <p>
+        Ein Glückskeks ist für mich die kleinste Coaching-Einheit der Welt. Ein einziger Satz kann die Kraft haben, alles zu verändern. Er schenkt dir einen neuen Blick auf dich, dein Leben und deine Situation – manchmal überraschend, aber immer mit einem wertvollen Impuls. Diese Impulse wollen wir hier sammeln und für dich nutzbar machen. Auch ohne jedesmal Kekse futtern zu müssen.
+      </p>
+      <p>
+        Das Besondere an diesen Zitaten und Sprüchen? Sie können etwas in dir bewegen. Ein kleiner Impuls von außen, der innen große Dinge bewirken kann – wenn du bereit bist, ihn zuzulassen. Bist du bereit, dich darauf einzulassen?
+      </p>
+      <p>
+        Diese Seite ist deine Einladung, aktiv mitzumachen. Welche Sprüche helfen dir? Welche Zitate geben dir Kraft, wenn du mal nicht weiter weißt? Teile sie mit uns und anderen. Du kannst hier deine Ideen für Micro-Coaching zeigen und uns verraten, welche Themen dich beschäftigen und wo du Unterstützung suchst.
+      </p>
+      <a href="/kontakt/" class="btn">Was sind deine Themen?</a>
+    </section>
+
+    <blockquote class="quote-card">
+      <p>Selbstermächtigung ist der Schlüssel zum Glück.</p>
+    </blockquote>
+
+    <p>
+      Wir können natürlich keine Therapie ersetzen, wenn sie nötig sein sollte. Aber wir wollen dir helfen, dein Bewusstsein für Selbstfürsorge und Selbstliebe zu schärfen. Damit du dir selbst helfen kannst – und dir die Unterstützung holst, die du vielleicht wirklich brauchst. Unsere Seite bietet dir Anleitungen und Inspirationen zum Selbstcoaching, immer als Einladung, niemals als absolute Wahrheit.
+    </p>
+
+    <section aria-labelledby="social" class="social-section">
+      <h3 id="social">Folge dem GlückskeksNinja auch auf:</h3>
+      <ul class="social-links">
+        <li><a href="https://facebook.com/glueckskeksninja" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://instagram.com/glueckskeksninja" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://linkedin.com/company/glueckskeksninja" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://www.amazon.de/stores/author/B0DMXDFNMM" target="_blank" rel="noopener noreferrer">Amazon</a></li>
+        <li><a href="https://chat.whatsapp.com/DRUeIpYAlC79NvdY2t2XV7" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

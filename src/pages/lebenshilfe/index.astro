@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://glueckskeksninja.de/' },
+    { '@type': 'ListItem', position: 2, name: 'Lebenshilfe', item: 'https://glueckskeksninja.de/lebenshilfe/' },
+  ],
+};
+---
+
+<BaseLayout
+  title="Lebenshilfe"
+  description="Anleitungen und Inspirationen zum Selbstcoaching – Hilfe zur Selbsthilfe mit Bewusstsein für Selbstfürsorge und Selbstliebe."
+  canonical="/lebenshilfe/"
+  schema={breadcrumbSchema}
+>
+  <article>
+    <h1>Lebenshilfe</h1>
+
+    <p>
+      Wir können natürlich keine Therapie ersetzen, wenn sie nötig sein sollte. Aber wir wollen dir helfen, dein Bewusstsein für Selbstfürsorge und Selbstliebe zu schärfen. Damit du dir selbst helfen kannst – und dir die Unterstützung holst, die du vielleicht wirklich brauchst.
+    </p>
+
+    <p>
+      Unsere Seite bietet dir Anleitungen und Inspirationen zum Selbstcoaching, immer als Einladung, niemals als absolute Wahrheit.
+    </p>
+
+    <blockquote class="quote-card">
+      <p>Selbstermächtigung ist der Schlüssel zum Glück.</p>
+    </blockquote>
+
+    <p>
+      <a href="/sprueche/">Zu den Sprüchen</a>
+      <span> · </span>
+      <a href="/kontakt/">Deine Themen mitteilen</a>
+    </p>
+  </article>
+</BaseLayout>

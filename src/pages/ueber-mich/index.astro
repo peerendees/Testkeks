@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'GlückskeksNinja',
+  url: 'https://glueckskeksninja.de',
+  description: 'Inspiration und Hilfe zur Selbsthilfe. Die kleinste Coaching-Einheit der Welt.',
+};
+---
+
+<BaseLayout
+  title="Über mich"
+  description="Über GlückskeksNinja – Inspiration für jeden Tag durch Zitate, Affirmationen und Sinnsprüche."
+  canonical="/ueber-mich/"
+  schema={personSchema}
+>
+  <article>
+    <h1>Über mich</h1>
+
+    <p>
+      Ein Glückskeks ist für mich die kleinste Coaching-Einheit der Welt. Ein einziger Satz kann die Kraft haben, alles zu verändern. Er schenkt dir einen neuen Blick auf dich, dein Leben und deine Situation – manchmal überraschend, aber immer mit einem wertvollen Impuls.
+    </p>
+
+    <p>
+      Diese Impulse wollen wir hier sammeln und für dich nutzbar machen. Auch ohne jedesmal Kekse futtern zu müssen. Der GlückskeksNinja reicht dir die Weisheiten der großen Bibliotheken verpackt in kleine Häppchen.
+    </p>
+
+    <p>
+      <a href="/kontakt/">Kontakt aufnehmen</a>
+    </p>
+  </article>
+</BaseLayout>
